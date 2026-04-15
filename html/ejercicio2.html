@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ejercicio 2 ">
+    <meta name="keywords" content="responsive cards, flexbox, CSS, diseño web">
+    <meta name="author" content="Taller Práctico 4">
+    <meta property="og:title" content="Ejercicio 2">
+    <meta property="og:description" content="Ejemplo Flexbox">
+    <meta property="og:type" content="website">
+    <title>Ejercicio2 </title>
+
+    <style>
+        
+        .heroBanner {
+            width: 100%;
+            height: 200px;
+            background-color: black;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .heroBanner > h1 {
+            font-size: 150px;
+            color: white;
+            margin: 0px;
+            font-family: Arial, Helvetica, sans-serif;
+            overflow: hidden;
+        }
+
+        .cardContainer {
+            background-color: #f5f4f9;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            padding: 30px;
+            height: 450px;
+            overflow: hidden;
+        }
+
+        .card {
+            width: 250px;
+            background: white;
+            border-radius: 10px;
+            margin-left: 10px;
+            margin-right: 10px;
+            overflow: hidden;
+        }
+
+        .card > img {
+            width: 100%;
+            height: 50%;
+            object-fit: cover;
+        }
+
+       
+        .cardContent {
+            padding: 12px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .cardContent > h3 {
+            color: #f31b41;
+            margin: 0px;
+            margin-top: 10px;
+        }
+
+        .cardContent > p {
+            margin: 0px;
+            margin-top: 15px;
+            color: #a4a4a4;
+            font-size: 15px;
+        }
+
+       
+        .footerBanner {
+            width: 100%;
+            height: 200px;
+            background-color: #1a002f;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .footerBanner > h1 {
+            font-size: 150px;
+            color: #f31b41;
+            margin: 0px;
+            font-family: Arial, Helvetica, sans-serif;
+            overflow: hidden;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="heroBanner">
+        <h1>Responsive Cards</h1>
+    </div>
+
+    <div class="cardContainer">
+        <div class="card">
+            <img src="../recursos/imagenes/playa.webp" alt="Cardz one">
+            <div class="cardContent">
+                <h3>Card One</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Neque deserunt voluptates ab magnam eos,
+                    aspernatur saepe veniam cum assumenda officia laboriosam laudantium quidem odit! Vel placeat eos
+                    aliquam in a!</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="../recursos/imagenes/2playa.jpg" alt="Card Two">
+            <div class="cardContent">
+                <h3>Card Two</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Neque deserunt voluptates ab magnam eos,
+                    aspernatur saepe veniam cum assumenda officia laboriosam laudantium quidem odit! Vel placeat eos
+                    aliquam in a!</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="../recursos/imagenes/3playa.jpg" alt="Card Three">
+            <div class="cardContent">
+                <h3>Card Three</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Neque deserunt voluptates ab magnam eos,
+                    aspernatur saepe veniam cum assumenda officia laboriosam laudantium quidem odit! Vel placeat eos
+                    aliquam in a!</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="../recursos/imagenes/jet.avif" alt="Card Four">
+            <div class="cardContent">
+                <h3>Card Four</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Neque deserunt voluptates ab magnam eos,
+                    aspernatur saepe veniam cum assumenda officia laboriosam laudantium quidem odit! Vel placeat eos
+                    aliquam in a!</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="footerBanner">
+        <h1>Using Flexbox</h1>
+    </div>
+
+    <a href="../index.html">Volver al Inicio</a>
+</body>
+
+</html>

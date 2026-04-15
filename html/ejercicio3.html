@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ejercicio 3">
+    <meta name="keywords" content="portafolio, galería HTML, CSS">
+    <meta name="author" content="Taller4">
+    <meta property="og:title" content=" Portafolio Fotográfico">
+    <meta property="og:description" content="Galería de fotografía ">
+    <meta property="og:type" content="website">
+    <title>Ejercicio3</title>
+
+    <style>
+        body {
+            margin-left: 70px;
+            margin-right: 70px;
+        }
+
+        a {
+            text-decoration: none;
+            color: #a4a4a4;
+            margin-left: 40px;
+            font-size: large;
+        }
+
+        h1,
+        em,
+        p,
+        a,
+        h3 {
+            font-family: 'Pacifico', cursive;
+        }
+
+        .heroSection {
+            width: 100%;
+            height: 300px;
+        }
+
+        .heroImageWrapper {
+            width: 60%;
+        }
+
+        .heroImageWrapper > img {
+            width: 800px;
+            overflow: hidden;
+            height: 295px;
+        }
+
+        .galleryPanel {
+            overflow: hidden;
+        }
+
+        .galleryRow {
+            display: flex;
+        }
+
+        .galleryRow > img {
+            margin: 5px;
+            width: 100%;
+            height: 130px;
+            overflow: hidden;
+        }
+
+        .portfolioSection {
+            width: 100%;
+            height: 500px;
+        }
+
+        .portfolioRow {
+            padding: 0px;
+            display: flex;
+        }
+
+        .portfolioRow > img {
+            margin: 10px;
+            width: 100%;
+            height: 230px;
+            overflow: hidden;
+        }
+
+        
+        .descriptionText {
+            color: #a4a4a4;
+            margin-right: 50px;
+        }
+    </style>
+</head>
+
+<body>
+    <table width="100%">
+        <tr>
+            <td width="60%">
+                <h1><em>SimpleTape</em></h1>
+            </td>
+            <td>
+                <a href="">Home</a>
+                <a href="">About</a>
+                <a href="">Portfolio</a>
+                <a href="">Blog</a>
+                <a href="">Contact</a>
+            </td>
+        </tr>
+    </table>
+
+    <div class="heroSection">
+        <table>
+            <tr>
+                <td class="heroImageWrapper">
+                    <img src="../recursos/imagenes/10.png" alt="Imagen principal de la galería">
+                </td>
+                <td class="galleryPanel">
+                    <p style="margin: 0px; margin-left: 5px;"><strong>Lastest from the gallery</strong></p>
+                    <div class="galleryRow">
+                        <img src="../recursos/imagenes/09.webp" alt="Galería 1">
+                        <img src="../recursos/imagenes/mt089.jpg" alt="Galería 2">
+                        <img src="../recursos/imagenes/Yamaha-XJ6-3.jpg" alt="Galería 3">
+                    </div>
+                    <div class="galleryRow">
+                        <img src="../recursos/imagenes/cb-600f-hornet-usada-3-800x533.jpg" alt="Galería 4">
+                        <img src="../recursos/imagenes/Kawasaki_Ninja_400_KRT_Edition_(facelift_model)_right_side.jpg" alt="Galería 5">
+                        <img src="../recursos/imagenes/ducaty.webp" alt="Galería 6">
+                    </div>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <h3>Our best work</h3>
+
+    <div class="portfolioSection">
+        <div class="portfolioRow">
+            <img src="../recursos/imagenes/trtrump.jpg" alt="Mejor  1">
+            <img src="../recursos/imagenes/tum.jpg" alt="Mejor 2">
+            <img src="../recursos/imagenes/day.webp" alt="Mejor 3">
+        </div>
+
+        <div class="portfolioRow">
+            <img src="../recursos/imagenes/r1.webp" alt="Mejor 4">
+            <img src="../recursos/imagenes/h2.jpg" alt="Mejor 5">
+            <img src="../recursos/imagenes/la mas rapida.jpg" alt="Mejor 6">
+        </div>
+    </div>
+
+    <table width="100%">
+        <tr>
+            <td>
+                <h3>What we do</h3>
+                <p class="descriptionText">Nulla sed justo vitae eros euismod volutpat. Mauris in fermentum justo. Vivamus in
+                    risus metus, nec
+                    rhoncus arcu. Sed eleifend laoreet elit sed viverra. Vivamus ornare mattis interdum. Integer
+                    convallis placerat aliquam. Vivamus id leo eget nunc lacinia pulvinar sit amet id nibh. 
+                    <a href="#" style="margin-left: 0px;">See more..</a>
+                </p>
+            </td>
+            <td>
+                <h3>How to Contact Us</h3>
+                <p class="descriptionText">Nulla sed justo vitae eros euismod volutpat. Mauris in fermentum justo. Vivamus in
+                    risus metus, nec rhoncus arcu. Sed eleifend laoreet elit sed viverra. Vivamus ornare mattis
+                    interdum. Integer convallis placerat aliquam. Vivamus id leo eget nunc lacinia pulvinar sit amet id
+                    nibh. <a href="#" style="margin-left: 0px;">See more..</a></p>
+            </td>
+        </tr>
+    </table>
+    
+</body>
+
+</html>

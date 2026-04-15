@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ejercicio1">
+    <meta name="keywords" content="design assets, stock video, fonts, graphics, flexbox, CSS">
+    <meta name="author" content="Taller  4">
+    <meta property="og:title" content="Ejercicio 1">
+    <meta property="og:description" content="diseño ">
+    <meta property="og:type" content="website">
+    <title>Ejercicio1</title>
+
+    <style>
+        body {
+            background-color: #f9f6ef;
+        }
+
+        .header {
+            width: 100%;
+            height: 120px;
+        }
+
+        h1,
+        p {
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+
+        .header > h1 {
+            color: #504620;
+            font-size: xxx-large;
+            margin-bottom: 10px;
+            margin-top: 0px;
+        }
+
+      
+        .subheader {
+            width: 100%;
+            height: 50px;
+        }
+
+        .subheader > p {
+            text-align: center;
+            color: #a6a59f;
+            font-size: x-large;
+            margin-top: 0px;
+            margin-bottom: 10px;
+        }
+
+        .flex {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+       
+        .cardGrid {
+            width: 100%;
+            height: 550px;
+            margin-top: 100px;
+            padding: 5px;
+        }
+
+        .columnOdd {
+            width: 16.6%;
+            height: 100%;
+            margin: 0px;
+            margin-top: 0px;
+            margin-bottom: 50px;
+            padding: 5px;
+            flex-wrap: wrap;
+            overflow: hidden;
+        }
+
+        .columnEven {
+            width: 16.6%;
+            height: 100%;
+            margin: 0px;
+            margin-top: 50px;
+            margin-bottom: 0px;
+            padding: 5px;
+            overflow: hidden;
+        }
+
+        .columnOdd > div,
+        .columnEven > div {
+            width: 90%;
+            height: 45%;
+            background-color: white;
+            border-radius: 15px;
+            margin: 10px;
+            border: solid 1px;
+            border-color: #a6a59f;
+            font-size: 13px;
+        }
+
+        .columnOdd p,
+        .columnEven p {
+            margin-left: 15px;
+            margin-bottom: 0px;
+        }
+
+   
+        img {
+            width: 85%;
+            height: 160px;
+            margin: 15px;
+            flex-wrap: wrap;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .trustedBrands {
+            width: 100%;
+            height: 150px;
+            margin-top: 0px;
+        }
+
+        .trustedBrands > p {
+            margin-bottom: 50px;
+            font-size: x-large;
+        }
+
+        s
+        .ctaButton {
+            width: 100%;
+            height: 70px;
+        }
+
+        .ctaButton > button {
+            background-color: #fcd607;
+            width: 100%;
+            height: 100%;
+            border-radius: 50px;
+            font-size: x-large;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header flex">
+        <h1>Desing Assets Used by World - Class Designers</h1>
+    </div>
+
+    <div class="subheader">
+        <p>20M+ Premium Assets - Mockups, Fonts, Videos & More! Unlimited Downloads</p>
+        <p>And Lifetime Commercial license for Just $16.50/Month!</p>
+    </div>
+
+    <div class="cardGrid flex">
+        <div class="columnOdd">
+            <div>
+                <p><strong>Stock Video</strong></p>
+                <p>6.8M+</p>
+                <img src="../recursos/imagenes/Stock Video.jpg" alt="Stock Video">
+            </div>
+            <div>
+                <p><strong>Fonts</strong></p>
+                <p>57,000+</p>
+                <img src="../recursos/imagenes/Fonts.png" alt="Fonts">
+            </div>
+        </div>
+
+        <div class="columnEven">
+            <div>
+                <p><strong>Video Templates</strong></p>
+                <p>120,000+</p>
+                <img src="../recursos/imagenes/Video Templates.jpg" alt="Video Templates">
+            </div>
+            <div>
+                <p><strong>Graphics</strong></p>
+                <p>210,000+</p>
+                <img src="../recursos/imagenes/Graphics.jpeg" alt="Graphics">
+            </div>
+        </div>
+
+        <div class="columnOdd">
+            <div>
+                <p><strong>Stock Photos</strong></p>
+                <p>11.3M+</p>
+                <img src="../recursos/imagenes/Stock Photos.jpg" alt="Stock Photos">
+            </div>
+            <div>
+                <p><strong>3D</strong></p>
+                <p>290,000+</p>
+                <img src="../recursos/imagenes/3D.png" alt="3D ">
+            </div>
+        </div>
+
+        <div class="columnEven">
+            <div>
+                <p><strong>Royalty-Free Music</strong></p>
+                <p>210,00+</p>
+                <img src="../recursos/imagenes/Royalty-Free Music.jpg" alt="Royalty-Free Music">
+            </div>
+            <div>
+                <p><strong>Add-ons</strong></p>
+                <p>24,000+</p>
+                <img src="../recursos/imagenes/Add-ons.png" alt="Add-ons">
+            </div>
+        </div>
+
+        <div class="columnOdd">
+            <div>
+                <p><strong>Sound Effects</strong></p>
+                <p>770,000+</p>
+                <img src="../recursos/imagenes/Sound Effects.jpeg" alt="Sound Effects">
+            </div>
+            <div>
+                <p><strong>Presentation Templates</strong></p>
+                <p>150,000+</p>
+                <img src="../recursos/imagenes/Presentation Templates.jpg" alt="Presentation Templates">
+            </div>
+        </div>
+
+        <div class="columnEven">
+            <div>
+                <p><strong>Graphics Templates</strong></p>
+                <p>330,000+</p>
+                <img src="../recursos/imagenes/Graphics Templates.png" alt="Graphics Templates">
+            </div>
+            <div>
+                <p><strong>All Categories</strong></p>
+                <p>20.4M+</p>
+                <img src="../recursos/imagenes/All Categorie.webp" alt="All Categories">
+            </div>
+        </div>
+    </div>
+
+    <div class="trustedBrands flex">
+        <p>TRUSTED BY TOP BRANDS</p>
+    </div>
+
+    <div class="ctaButton">
+        <button><strong>Show More →</strong></button>
+    </div>
+
+    <a href="../index.html">Volver al Inicio</a>
+    
+</body>
+
+</html>
